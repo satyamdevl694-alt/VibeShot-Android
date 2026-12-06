@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - VibeShot</title>
+  <!-- Google Fonts & Material Symbols Outlined -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+
+  <style>
+    :root {
+      --purple: #7545D8;
+      --purple-light: #9B70EF;
+      --purple-bg: #F0EAFE;
+      --dark: #19152B;
+      --grey: #68647A;
+      --light: #F7F5FC;
+      --border-light: #EAE5F5;
+      --green-bg: #EFFAF3;
+      --green-border: #CDEBD7;
+      --green-icon: #23834A;
+      --green-text: #21663D;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: #FFFFFF;
+      color: var(--dark);
+      font-family: 'Inter', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+    }
+
+    /* Sticky AppBar */
+    .app-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: #FFFFFF;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 14px 0 20px;
+    }
+
+    .app-bar-inner {
+      width: 100%;
+      max-width: 720px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .app-bar-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--dark);
+      letter-spacing: -0.2px;
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      color: var(--purple);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      padding: 8px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .lang-btn:hover {
+      background-color: var(--purple-bg);
+    }
+
+    .lang-btn .material-symbols-outlined {
+      font-size: 19px;
+    }
+
+    /* Main Container */
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 10px 20px 32px 20px;
+    }
+
+    /* Header Card */
+    .header-card {
+      padding: 22px;
+      background: linear-gradient(135deg, #7545D8 0%, #9B70EF 100%);
+      border-radius: 22px;
+      color: #FFFFFF;
+    }
+
+    .shield-box {
+      height: 48px;
+      width: 48px;
+      background-color: rgba(255, 255, 255, 0.18);
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .shield-box .material-symbols-outlined {
+      font-size: 28px;
+      color: #FFFFFF;
+    }
+
+    .brand-title {
+      margin-top: 18px;
+      font-size: 27px;
+      font-weight: 900;
+      color: #FFFFFF;
+      line-height: 1.2;
+    }
+
+    .brand-subtitle {
+      margin-top: 5px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #FFFFFF;
+    }
+
+    .effective-date {
+      margin-top: 16px;
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* Important Notice */
+    .notice-card {
+      margin-top: 22px;
+      padding: 16px;
+      background-color: var(--green-bg);
+      border: 1px solid var(--green-border);
+      border-radius: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+
+    .notice-card .material-symbols-outlined {
+      color: var(--green-icon);
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .notice-text {
+      color: var(--green-text);
+      font-size: 12.5px;
+      line-height: 1.6;
+      font-weight: 600;
+    }
+
+    /* Sections List */
+    .sections-wrapper {
+      margin-top: 24px;
+    }
+
+    .policy-section {
+      margin-bottom: 23px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+
+    .section-icon-box {
+      height: 32px;
+      width: 32px;
+      background-color: var(--purple-bg);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-icon-box .material-symbols-outlined {
+      color: var(--purple);
+      font-size: 18px;
+    }
+
+    .section-title {
+      padding-top: 4px;
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--dark);
+      line-height: 1.35;
+    }
+
+    .section-body {
+      margin-top: 10px;
+      font-size: 13px;
+      line-height: 1.75;
+      color: var(--grey);
+    }
+
+    .points-list {
+      margin-top: 9px;
+      list-style: none;
+    }
+
+    .point-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 7px;
+      padding-left: 3px;
+    }
+
+    .point-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--purple);
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    .point-text {
+      font-size: 12.5px;
+      line-height: 1.65;
+      color: var(--grey);
+    }
+
+    /* Contact Card */
+    .contact-card {
+      padding: 19px;
+      background-color: var(--light);
+      border: 1px solid var(--border-light);
+      border-radius: 18px;
+    }
+
+    .contact-title {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--dark);
+    }
+
+    .contact-desc {
+      margin-top: 8px;
+      font-size: 12.5px;
+      line-height: 1.65;
+      color: var(--grey);
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 15px;
+    }
+
+    .contact-row.email-row {
+      margin-top: 12px;
+    }
+
+    .contact-row .material-symbols-outlined {
+      color: var(--purple);
+      font-size: 19px;
+      flex-shrink: 0;
+    }
+
+    .owner-text {
+      color: var(--dark);
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .email-link {
+      color: var(--purple);
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      flex: 1;
+      word-break: break-all;
+    }
+
+    .email-link:hover {
+      text-decoration: underline;
+    }
+
+    .copy-btn {
+      background: transparent;
+      border: none;
+      color: var(--purple);
+      cursor: pointer;
+      padding: 6px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.2s;
+    }
+
+    .copy-btn:hover {
+      background-color: var(--purple-bg);
+    }
+
+    .copy-btn .material-symbols-outlined {
+      font-size: 18px;
+    }
+
+    /* Footer */
+    .footer-note {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.6;
+      color: var(--grey);
+    }
+
+    /* Snackbar / Toast */
+    .snackbar {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background-color: #323232;
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 500;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+      z-index: 999;
+      pointer-events: none;
+    }
+
+    .snackbar.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- AppBar -->
+  <header class="app-bar">
+    <div class="app-bar-inner">
+      <div class="app-bar-title" id="appBarTitle">Privacy Policy</div>
+      <button class="lang-btn" id="langToggleBtn" onclick="toggleLanguage()">
+        <span class="material-symbols-outlined">translate</span>
+        <span id="langToggleLabel">हिन्दी</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Body Content -->
+  <main class="container">
+    <!-- Gradient Header -->
+    <section class="header-card">
+      <div class="shield-box">
+        <span class="material-symbols-outlined">shield</span>
+      </div>
+      <h1 class="brand-title">VibeShot</h1>
+      <p class="brand-subtitle" id="headerSubtitle">Your privacy, your choices, your control.</p>
+      <p class="effective-date" id="effectiveDate">Effective date: December 6, 2026</p>
+    </section>
+
+    <!-- Important E2EE Notice -->
+    <section class="notice-card">
+      <span class="material-symbols-outlined">verified_user</span>
+      <p class="notice-text" id="noticeText">
+        VibeShot uses End-to-End Encryption (E2EE) for supported private chats. When encryption is active, messages are encrypted on the sender’s device and are designed to be readable only by the intended recipient on their device. Some technical information, such as account details and delivery timestamps, may still be processed to operate the service.
+      </p>
+    </section>
+
+    <!-- Dynamic Policy Sections -->
+    <section class="sections-wrapper" id="sectionsContainer"></section>
+
+    <!-- Contact Card -->
+    <section class="contact-card">
+      <h2 class="contact-title" id="contactTitle">Contact &amp; Support</h2>
+      <p class="contact-desc" id="contactDesc">
+        For privacy questions, security concerns, account assistance or any other support, contact the owner and support team.
+      </p>
+      <div class="contact-row">
+        <span class="material-symbols-outlined">person</span>
+        <span class="owner-text" id="ownerText">Owner: Satyam</span>
+      </div>
+      <div class="contact-row email-row">
+        <span class="material-symbols-outlined">mail</span>
+        <a href="mailto:satyamdevl694@gmail.com" class="email-link">satyamdevl694@gmail.com</a>
+        <button class="copy-btn" id="copyBtn" title="Copy email" onclick="copyEmail()">
+          <span class="material-symbols-outlined">content_copy</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer Note -->
+    <p class="footer-note" id="footerNote">
+      By using VibeShot, you acknowledge that you have read and understood this Privacy Policy.
+    </p>
+  </main>
+
+  <!-- Toast Notification -->
+  <div class="snackbar" id="snackbar">Email copied</div>
+
+  <script>
+    let isHindi = false;
+
+    const englishSections = [
+      {
+        title: '1. Introduction',
+        icon: 'waving_hand',
+        body: 'Welcome to VibeShot. VibeShot is a social communication platform designed to help people connect, communicate and share moments. This Privacy Policy explains what information may be collected, how it is used, how it may be shared and what choices you have. Our goal is to handle your information responsibly and explain our practices clearly.',
+        points: [
+          'VibeShot is owned and managed by Satyam.',
+          'This policy applies to the VibeShot mobile application and related services.',
+          'Please read this policy before creating an account or using the application.'
+        ]
+      },
+      {
+        title: '2. Information You Provide',
+        icon: 'person',
+        body: 'When you register and use VibeShot, you may provide information that helps us create and operate your account and deliver the features you choose to use.',
+        points: [
+          'Account information such as username, display name, phone number and password-related account data.',
+          'Profile information such as profile photograph, biography and other details you choose to add.',
+          'Messages, captions, comments and other content you create or send.',
+          'Photos, videos and other media you choose to upload or share.',
+          'Information you provide when contacting our support team.'
+        ]
+      },
+      {
+        title: '3. Messages and Chats',
+        icon: 'chat_bubble_outline',
+        body: 'VibeShot provides private conversations and messaging features. To deliver messages to the intended recipient, message content and related information may be processed and stored by the services that operate the application. Where end-to-end encryption is supported and active, message content is encrypted as described in Section 4.',
+        points: [
+          'Messages may include text, photographs, videos and other supported media.',
+          'Message information may include sender, recipient, message type and delivery-related timestamps.',
+          'Read receipts and message status indicators may be used where supported by the application.',
+          'Message requests may help you manage conversations from people you have not accepted.',
+          'Blocking, muting, hiding and other chat controls help you manage your communication experience.',
+          'Do not assume that a message has been permanently deleted simply because it disappears from your screen. Copies, backups or recipient-held copies may remain.'
+        ]
+      },
+      {
+        title: '4. End-to-End Encryption and Your Privacy',
+        icon: 'lock',
+        body: 'VibeShot uses End-to-End Encryption (E2EE) for supported private chats where the encryption feature is active. Messages are encrypted on the sender’s device and are intended to be decrypted on the intended recipient’s device. Properly implemented end-to-end encryption is designed so that the service provider cannot read the plaintext content of those protected messages while they are in transit or stored in encrypted form.',
+        points: [
+          'Only the intended participants with the required cryptographic keys should be able to read the content of a properly encrypted conversation.',
+          'VibeShot is designed to prevent its server infrastructure from reading the plaintext content of chats protected by active end-to-end encryption.',
+          'Encryption coverage may depend on the message type, conversation type, app version and whether the feature is enabled. Do not assume that every feature, attachment, group conversation or backup is encrypted unless the app explicitly identifies it as protected.',
+          'End-to-end encryption does not hide all metadata. Account identifiers, delivery status, timestamps, device or service diagnostics and other technical information may still be processed to operate and secure the service.',
+          'The recipient can save, copy, photograph or screenshot content after receiving it. Encryption cannot prevent a recipient from sharing content they can legitimately view.',
+          'Your device security matters. A compromised, unlocked or shared device may expose messages after they have been decrypted for display.',
+          'Keep VibeShot updated and protect your device, screen lock and account credentials.'
+        ]
+      },
+      {
+        title: '5. Photos, Videos, Camera and Gallery',
+        icon: 'photo_library',
+        body: 'VibeShot allows you to capture, select and share photographs and videos. Media access is used to provide the features you request.',
+        points: [
+          'Camera access may be requested when you use camera-related features.',
+          'Photo and video access may be requested when you select media from your device gallery.',
+          'Microphone access may be requested for features that record or capture audio.',
+          'Selected media may be uploaded to the application’s storage services so it can be delivered or displayed.',
+          'Media you send to another person may be saved, copied or captured by that recipient.',
+          'The encryption status of media attachments depends on whether that media type is covered by the active encryption implementation.',
+          'Only grant permissions that you are comfortable allowing. You can manage app permissions through your device settings.'
+        ]
+      },
+      {
+        title: '6. Profiles and User Discovery',
+        icon: 'account_circle',
+        body: 'VibeShot may display profile information to help users find and recognize one another. The information visible to others depends on the features and privacy settings available in the application.',
+        points: [
+          'Your username and profile information may be visible to other users.',
+          'Profile photographs and details you choose to publish may be displayed to people using VibeShot.',
+          'You should avoid placing private contact details or sensitive personal information in public profile fields.',
+          'You are responsible for ensuring that information you add to your profile is appropriate to share.'
+        ]
+      },
+      {
+        title: '7. Posts, Likes and Comments',
+        icon: 'article',
+        body: 'VibeShot may allow you to publish posts and interact with content shared by other users. When you publish or interact with content, information associated with that activity may be processed to operate these features.',
+        points: [
+          'Posts and their attached photographs or videos.',
+          'Likes, comments and other supported interactions.',
+          'Saved posts and related account activity.',
+          'Information needed to display, organize and deliver content.',
+          'Content may be visible to other users according to the availability and privacy controls of the relevant feature.'
+        ]
+      },
+      {
+        title: '8. Stories and Story Views',
+        icon: 'auto_stories',
+        body: 'Where stories are available, VibeShot may process the story content you upload and information related to viewing those stories.',
+        points: [
+          'Stories may contain photographs, videos or other supported media.',
+          'Story viewing information may be used to show view-related details where the feature supports it.',
+          'Other users may view, save or capture content displayed on their devices.',
+          'Do not publish content that you do not want other people to see.'
+        ]
+      },
+      {
+        title: '9. Online Status and Chat Privacy Controls',
+        icon: 'visibility',
+        body: 'VibeShot provides or may provide settings that help you control parts of your communication experience.',
+        points: [
+          'Online status settings may control whether your availability is displayed.',
+          'Blocked users may be prevented from interacting with you through supported features.',
+          'Muted conversations may reduce unwanted notifications.',
+          'Hidden chats and PIN-related controls can help keep conversations less visible on your device.',
+          'A hide PIN is a privacy convenience, not a guarantee that content is encrypted or impossible to access.',
+          'These controls do not prevent recipients from taking screenshots, copying content or retaining media they have received.'
+        ]
+      },
+      {
+        title: '10. Account Password and Security',
+        icon: 'security',
+        body: 'We use account-related information to support login, account access and security functions. You are responsible for protecting your login credentials.',
+        points: [
+          'Choose a strong, unique password and never share it with anyone.',
+          'Do not reuse your VibeShot password on other websites or applications.',
+          'Contact support if you believe someone has accessed your account without permission.',
+          'Password recovery and verification features may process your account contact details and verification information.',
+          'VibeShot support will not ask you to disclose your existing password.'
+        ]
+      },
+      {
+        title: '11. Notifications and Verification',
+        icon: 'notifications',
+        body: 'VibeShot may use notification and verification services to deliver relevant account messages, alerts and security-related communications.',
+        points: [
+          'Notifications may inform you about messages and supported app activity.',
+          'Device notification tokens may be processed to route notifications to your device.',
+          'Verification information may be processed when you use supported account recovery or verification features.',
+          'You can control notification permissions through your device settings.'
+        ]
+      },
+      {
+        title: '12. Device Permissions',
+        icon: 'phonelink_setup',
+        body: 'Some VibeShot features require access to specific device capabilities. Permissions are requested when needed for the relevant feature.',
+        points: [
+          'Camera: for capturing photographs or videos.',
+          'Photos and videos: for selecting and sharing media.',
+          'Microphone: for supported audio or recording features.',
+          'Notifications: for receiving supported alerts.',
+          'If you deny a permission, the related feature may not work as intended. You can change permissions in your device settings.'
+        ]
+      },
+      {
+        title: '13. Information Collected Automatically',
+        icon: 'phone_android',
+        body: 'When you use the application, certain technical and operational information may be processed by VibeShot or its service providers to keep the application working and help investigate errors or security issues.',
+        points: [
+          'Basic device and application information, such as operating system and app version.',
+          'Technical logs and error information where generated by the application or its providers.',
+          'Network and service information needed to connect to application services.',
+          'Information necessary to protect the service against misuse, spam or unauthorized activity.'
+        ]
+      },
+      {
+        title: '14. How We Use Information',
+        icon: 'settings',
+        body: 'Information is used for legitimate application purposes, including providing the features you choose to use and maintaining the service.',
+        points: [
+          'Creating and maintaining user accounts.',
+          'Delivering messages and user-selected media.',
+          'Displaying profiles, posts, stories and supported interactions.',
+          'Operating privacy, blocking and account-security controls.',
+          'Providing notifications and account recovery functions.',
+          'Troubleshooting technical issues and improving reliability.',
+          'Detecting abuse, spam, fraud and violations of applicable rules.',
+          'Responding to support requests and protecting users and the service.'
+        ]
+      },
+      {
+        title: '15. Third-Party Service Providers',
+        icon: 'cloud',
+        body: 'VibeShot relies on external technology providers to operate certain application services. Information may be processed by these providers only as needed for the services they supply, subject to their own terms and privacy practices.',
+        points: [
+          'Supabase may provide backend services such as authentication, database and file storage.',
+          'Google Firebase services may be used for supported application infrastructure and notifications.',
+          'These providers may process technical or account-related information to perform their services.',
+          'Their handling of information is also governed by their own policies and applicable terms.',
+          'We do not control every aspect of third-party infrastructure. Users should review the relevant providers’ privacy documentation.'
+        ]
+      },
+      {
+        title: '16. Sharing of Information',
+        icon: 'share',
+        body: 'We do not sell your personal information. Information may be shared only in circumstances necessary to operate the service, comply with law or protect users and the application.',
+        points: [
+          'With the user or users you choose to communicate or share content with.',
+          'With infrastructure providers that help operate VibeShot.',
+          'When required by applicable law, legal process or a valid government request.',
+          'When reasonably necessary to investigate abuse, fraud, security incidents or threats to users.',
+          'In connection with a business transfer or restructuring, subject to appropriate safeguards and applicable law.'
+        ]
+      },
+      {
+        title: '17. Data Storage and Retention',
+        icon: 'storage',
+        body: 'Information is retained for as long as reasonably necessary to provide the service, maintain account functionality, meet legal obligations and resolve disputes. Retention periods may differ depending on the type of information and the purpose for which it is used.',
+        points: [
+          'Messages and media may remain stored while needed to provide messaging and related features.',
+          'Some technical records may be retained for security, troubleshooting or operational purposes.',
+          'Copies held by other users may remain even if you remove content from your own device.',
+          'Backups and provider-managed records may take additional time to expire or be removed.'
+        ]
+      },
+      {
+        title: '18. Your Choices and Rights',
+        icon: 'tune',
+        body: 'You have choices about the information you provide and the way you use VibeShot. Depending on applicable law and technical availability, you may request access to, correction of or deletion of personal information.',
+        points: [
+          'Update profile details through supported account settings.',
+          'Manage available online status and chat privacy settings.',
+          'Block users or manage conversations using supported controls.',
+          'Manage device permissions and notifications through your phone settings.',
+          'Contact support to ask about your information or request account-related assistance.',
+          'You may request account or data deletion by contacting the support email. We may need to verify your identity before processing a request.'
+        ]
+      },
+      {
+        title: '19. Account and Content Deletion',
+        icon: 'delete_outline',
+        body: 'If you want to close your account or request deletion of personal information, contact us using the support email listed below. Please include enough information for us to identify your account, but never send your password.',
+        points: [
+          'We may ask for reasonable verification before acting on a request.',
+          'Information that must be retained for legal, security or legitimate operational reasons may not be immediately deleted.',
+          'Content already received or copied by other users may remain outside our control.',
+          'Deletion from backups or third-party systems may follow their own retention schedules.'
+        ]
+      },
+      {
+        title: '20. Children’s Privacy',
+        icon: 'family_restroom',
+        body: 'VibeShot is not intended to be used by children below the minimum age required by applicable law. We do not knowingly seek to collect personal information from children who are not permitted to use the service. If you believe a child has provided personal information in violation of applicable requirements, contact us so we can review the matter.',
+        points: []
+      },
+      {
+        title: '21. Safety and User Responsibility',
+        icon: 'health_and_safety',
+        body: 'We want users to have a respectful and safe experience. However, no online service can guarantee absolute security or prevent every form of misuse.',
+        points: [
+          'Do not share passwords, OTPs or financial details.',
+          'Be careful when communicating with people you do not know.',
+          'Do not send private photographs or sensitive information to people you do not trust.',
+          'Report suspicious behavior or security concerns to our support team.',
+          'Use blocking and privacy controls when someone makes you uncomfortable.'
+        ]
+      },
+      {
+        title: '22. International Processing',
+        icon: 'public',
+        body: 'Depending on the infrastructure used to operate VibeShot, information may be processed or stored in data centers located in countries other than your own. Where applicable, we take reasonable steps to use service providers and processes intended to protect information in accordance with relevant legal requirements.',
+        points: []
+      },
+      {
+        title: '23. Changes to This Policy',
+        icon: 'update',
+        body: 'We may update this Privacy Policy when VibeShot features, technology, legal requirements or data practices change. The updated version will be published in the application or through an official policy page. The effective date at the beginning of this document will be updated when appropriate. Please review this page periodically.',
+        points: []
+      },
+      {
+        title: '24. Contact the Owner',
+        icon: 'support_agent',
+        body: 'If you have any questions, complaints, privacy requests or security concerns regarding VibeShot, please contact the owner and support team. We welcome feedback and will review genuine concerns.',
+        points: [
+          'Owner: Satyam',
+          'Application: VibeShot',
+          'Support email: satyamdevl694@gmail.com'
+        ]
+      }
+    ];
+
+    const hindiSections = [
+      {
+        title: '1. परिचय',
+        icon: 'waving_hand',
+        body: 'VibeShot में आपका स्वागत है। VibeShot एक सोशल और कम्युनिकेशन प्लेटफॉर्म है, जिसका उद्देश्य लोगों को जुड़ने, बातचीत करने और अपने खास पल साझा करने में मदद करना है। यह गोपनीयता नीति बताती है कि आपकी कौन-सी जानकारी ली जा सकती है, उसका उपयोग कैसे किया जाता है और आपके पास कौन-से विकल्प हैं। हमारा उद्देश्य आपकी जानकारी को जिम्मेदारी से संभालना और अपनी प्रक्रियाओं को स्पष्ट रखना है।',
+        points: [
+          'VibeShot का स्वामित्व और संचालन Satyam द्वारा किया जाता है।',
+          'यह नीति VibeShot मोबाइल ऐप और उससे जुड़ी सेवाओं पर लागू होती है।',
+          'अकाउंट बनाने या ऐप का उपयोग करने से पहले इस नीति को पढ़ें।'
+        ]
+      },
+      {
+        title: '2. आपके द्वारा दी गई जानकारी',
+        icon: 'person',
+        body: 'जब आप VibeShot पर रजिस्टर करते हैं और इसका उपयोग करते हैं, तो आप अकाउंट बनाने और ऐप के फीचर्स चलाने के लिए कुछ जानकारी दे सकते हैं।',
+        points: [
+          'अकाउंट जानकारी जैसे यूज़रनेम, नाम, फोन नंबर और पासवर्ड से जुड़ा अकाउंट डेटा।',
+          'प्रोफाइल फोटो, बायो और आपके द्वारा जोड़ी गई अन्य प्रोफाइल जानकारी।',
+          'आपके मैसेज, कैप्शन, कमेंट और अन्य सामग्री।',
+          'आपके द्वारा अपलोड या शेयर की गई फोटो, वीडियो और मीडिया।',
+          'सपोर्ट टीम से संपर्क करते समय दी गई जानकारी।'
+        ]
+      },
+      {
+        title: '3. मैसेज और चैट',
+        icon: 'chat_bubble_outline',
+        body: 'VibeShot निजी बातचीत और मैसेजिंग की सुविधा देता है। मैसेज सही व्यक्ति तक पहुंचाने के लिए मैसेज की सामग्री और उससे जुड़ी जानकारी ऐप की सेवाओं द्वारा प्रोसेस और स्टोर की जा सकती है। जहां end-to-end encryption समर्थित और सक्रिय है, वहां मैसेज की सुरक्षा Section 4 में बताई गई है।',
+        points: [
+          'मैसेज में टेक्स्ट, फोटो, वीडियो और अन्य समर्थित मीडिया हो सकते हैं।',
+          'मैसेज भेजने वाले और पाने वाले की जानकारी, मैसेज का प्रकार और समय जैसी जानकारी प्रोसेस हो सकती है।',
+          'जहां सुविधा उपलब्ध है, वहां रीड रिसीट और मैसेज स्टेटस दिखाए जा सकते हैं।',
+          'मैसेज रिक्वेस्ट से आप उन लोगों की बातचीत नियंत्रित कर सकते हैं जिन्हें आपने अभी स्वीकार नहीं किया है।',
+          'ब्लॉक, म्यूट और हाइड जैसे विकल्प बातचीत को मैनेज करने में मदद करते हैं।',
+          'स्क्रीन से मैसेज हटने का अर्थ यह नहीं है कि उसकी हर कॉपी हमेशा के लिए मिट गई है। बैकअप या प्राप्तकर्ता के पास कॉपी रह सकती है।'
+        ]
+      },
+      {
+        title: '4. End-to-End Encryption और आपकी गोपनीयता',
+        icon: 'lock',
+        body: 'VibeShot उन समर्थित निजी चैट में End-to-End Encryption (E2EE) का उपयोग करता है जहां encryption सुविधा सक्रिय है। मैसेज भेजने वाले के डिवाइस पर एन्क्रिप्ट होते हैं और इच्छित प्राप्तकर्ता के डिवाइस पर डिक्रिप्ट होने के लिए बनाए गए हैं। सही तरीके से लागू end-to-end encryption का उद्देश्य यह है कि सेवा प्रदाता सुरक्षित मैसेज का मूल पढ़ने योग्य कंटेंट न पढ़ सके।',
+        points: [
+          'सही तरीके से एन्क्रिप्ट की गई बातचीत को केवल जरूरी cryptographic keys रखने वाले इच्छित प्रतिभागी ही पढ़ सकने चाहिए।',
+          'VibeShot का उद्देश्य सक्रिय end-to-end encryption से सुरक्षित चैट के मूल कंटेंट को अपने सर्वर पर पढ़े जाने से रोकना है।',
+          'Encryption का दायरा मैसेज के प्रकार, बातचीत के प्रकार, ऐप वर्जन और फीचर सक्रिय होने पर निर्भर हो सकता है। जब तक ऐप स्पष्ट रूप से सुरक्षित न बताए, हर फीचर, अटैचमेंट, ग्रुप चैट या बैकअप को encrypted न मानें।',
+          'Encryption हर metadata नहीं छिपाता। अकाउंट पहचान, डिलीवरी स्टेटस, समय, डिवाइस या सर्विस की तकनीकी जानकारी सेवा चलाने और सुरक्षित रखने के लिए प्रोसेस हो सकती है।',
+          'प्राप्तकर्ता मैसेज देखने के बाद उसे सेव, कॉपी या स्क्रीनशॉट कर सकता है। Encryption प्राप्तकर्ता को उसके द्वारा देखी जा सकने वाली सामग्री साझा करने से नहीं रोक सकता।',
+          'आपके डिवाइस की सुरक्षा भी जरूरी है। अनलॉक, साझा या compromised डिवाइस पर डिक्रिप्ट होने के बाद मैसेज उजागर हो सकते हैं।',
+          'VibeShot अपडेट रखें और अपने फोन, स्क्रीन लॉक तथा अकाउंट पासवर्ड को सुरक्षित रखें।'
+        ]
+      },
+      {
+        title: '5. फोटो, वीडियो, कैमरा और गैलरी',
+        icon: 'photo_library',
+        body: 'VibeShot में आप फोटो और वीडियो कैप्चर कर सकते हैं, अपने फोन से चुन सकते हैं और शेयर कर सकते हैं। इन सुविधाओं को चलाने के लिए जरूरी डिवाइस परमिशन मांगी जा सकती हैं।',
+        points: [
+          'कैमरा फीचर इस्तेमाल करने पर कैमरा परमिशन मांगी जा सकती है।',
+          'फोन की गैलरी से फोटो और वीडियो चुनने पर मीडिया परमिशन मांगी जा सकती है।',
+          'ऑडियो रिकॉर्डिंग या समर्थित फीचर्स के लिए माइक्रोफोन परमिशन मांगी जा सकती है।',
+          'आपके द्वारा भेजा गया मीडिया ऐप की स्टोरेज सेवाओं पर अपलोड हो सकता है।',
+          'प्राप्तकर्ता आपके भेजे मीडिया को सेव, कॉपी या स्क्रीनशॉट कर सकता है।',
+          'मीडिया अटैचमेंट पर encryption लागू है या नहीं, यह उस मीडिया प्रकार के encryption implementation पर निर्भर करता है।',
+          'आप अपने फोन की सेटिंग्स से परमिशन नियंत्रित कर सकते हैं।'
+        ]
+      },
+      {
+        title: '6. प्रोफाइल और यूज़र खोज',
+        icon: 'account_circle',
+        body: 'VibeShot यूज़र्स को एक-दूसरे को खोजने और पहचानने में मदद करने के लिए प्रोफाइल जानकारी दिखा सकता है। दूसरों को क्या दिखाई देगा, यह ऐप में उपलब्ध फीचर्स और प्राइवेसी सेटिंग्स पर निर्भर करता है।',
+        points: [
+          'आपका यूज़रनेम और प्रोफाइल जानकारी दूसरे यूज़र्स को दिखाई दे सकती है।',
+          'प्रोफाइल फोटो और आपके द्वारा प्रकाशित जानकारी दिखाई जा सकती है।',
+          'पब्लिक प्रोफाइल में निजी संपर्क जानकारी या संवेदनशील विवरण न डालें।',
+          'आप जो जानकारी प्रोफाइल में जोड़ते हैं, उसे शेयर करने की जिम्मेदारी आपकी है।'
+        ]
+      },
+      {
+        title: '7. पोस्ट, लाइक और कमेंट',
+        icon: 'article',
+        body: 'VibeShot में आप पोस्ट प्रकाशित कर सकते हैं और अन्य यूज़र्स की सामग्री के साथ बातचीत कर सकते हैं। इन फीचर्स को चलाने के लिए आपकी गतिविधि से जुड़ी जानकारी प्रोसेस की जा सकती है।',
+        points: [
+          'आपकी पोस्ट और उनके साथ जुड़ी फोटो या वीडियो।',
+          'लाइक, कमेंट और अन्य समर्थित गतिविधियां।',
+          'सेव की गई पोस्ट और उससे जुड़ी अकाउंट गतिविधि।',
+          'कंटेंट को दिखाने और व्यवस्थित करने के लिए जरूरी जानकारी।',
+          'किसे कंटेंट दिखाई देगा, यह संबंधित फीचर के प्राइवेसी विकल्पों पर निर्भर करता है।'
+        ]
+      },
+      {
+        title: '8. स्टोरी और स्टोरी व्यू',
+        icon: 'auto_stories',
+        body: 'जहां स्टोरी फीचर उपलब्ध है, वहां आपके द्वारा अपलोड की गई स्टोरी और उसे देखने से जुड़ी जानकारी प्रोसेस की जा सकती है।',
+        points: [
+          'स्टोरी में फोटो, वीडियो या अन्य समर्थित मीडिया हो सकता है।',
+          'जहां सुविधा उपलब्ध है, वहां स्टोरी व्यू की जानकारी दिखाई जा सकती है।',
+          'दूसरे यूज़र्स अपने डिवाइस पर दिखाई गई सामग्री को सेव या कैप्चर कर सकते हैं।',
+          'ऐसी सामग्री प्रकाशित न करें जिसे आप दूसरों को नहीं दिखाना चाहते।'
+        ]
+      },
+      {
+        title: '9. ऑनलाइन स्टेटस और चैट प्राइवेसी',
+        icon: 'visibility',
+        body: 'VibeShot में कुछ सेटिंग्स उपलब्ध हैं जो आपकी बातचीत और उपलब्धता को नियंत्रित करने में मदद करती हैं।',
+        points: [
+          'ऑनलाइन स्टेटस सेटिंग से आपकी उपलब्धता दिखाने का तरीका नियंत्रित हो सकता है।',
+          'ब्लॉक करने से समर्थित फीचर्स के जरिए किसी यूज़र की आपसे बातचीत रोकी जा सकती है।',
+          'म्यूट करने से अनचाही नोटिफिकेशन कम हो सकती हैं।',
+          'हाइड चैट और PIN जैसे विकल्प आपके डिवाइस पर बातचीत को कम दिखाई देने में मदद करते हैं।',
+          'हाइड PIN सुविधा अपने आप में encryption या पूर्ण सुरक्षा की गारंटी नहीं है।',
+          'ये विकल्प किसी दूसरे यूज़र को स्क्रीनशॉट लेने या मिली हुई सामग्री सेव करने से पूरी तरह नहीं रोकते।'
+        ]
+      },
+      {
+        title: '10. अकाउंट पासवर्ड और सुरक्षा',
+        icon: 'security',
+        body: 'लॉगिन, अकाउंट एक्सेस और सुरक्षा सुविधाओं को चलाने के लिए अकाउंट से जुड़ी जानकारी का उपयोग किया जा सकता है। अपने लॉगिन विवरण सुरक्षित रखना आपकी जिम्मेदारी है।',
+        points: [
+          'मजबूत और अलग पासवर्ड चुनें।',
+          'अपना VibeShot पासवर्ड किसी के साथ साझा न करें।',
+          'यदि आपको लगे कि किसी ने आपका अकाउंट एक्सेस किया है, तो सपोर्ट से संपर्क करें।',
+          'पासवर्ड रिकवरी में अकाउंट संपर्क और वेरिफिकेशन जानकारी प्रोसेस हो सकती है।',
+          'VibeShot सपोर्ट आपसे आपका मौजूदा पासवर्ड नहीं मांगेगा।'
+        ]
+      },
+      {
+        title: '11. नोटिफिकेशन और वेरिफिकेशन',
+        icon: 'notifications',
+        body: 'VibeShot अकाउंट से जुड़े संदेश, अलर्ट और सुरक्षा संबंधी सूचनाएं भेजने के लिए नोटिफिकेशन और वेरिफिकेशन सेवाओं का उपयोग कर सकता है।',
+        points: [
+          'नए मैसेज और समर्थित ऐप गतिविधियों की नोटिफिकेशन।',
+          'आपके डिवाइस तक नोटिफिकेशन पहुंचाने के लिए डिवाइस टोकन प्रोसेस हो सकता है।',
+          'अकाउंट रिकवरी या वेरिफिकेशन के दौरान सत्यापन जानकारी प्रोसेस हो सकती है।',
+          'आप फोन की सेटिंग्स से नोटिफिकेशन नियंत्रित कर सकते हैं।'
+        ]
+      },
+      {
+        title: '12. डिवाइस परमिशन',
+        icon: 'phonelink_setup',
+        body: 'कुछ VibeShot फीचर्स के लिए आपके फोन की विशेष सुविधाओं का एक्सेस जरूरी हो सकता है। संबंधित फीचर इस्तेमाल करने पर परमिशन मांगी जा सकती है।',
+        points: [
+          'कैमरा: फोटो और वीडियो कैप्चर करने के लिए।',
+          'फोटो और वीडियो: मीडिया चुनने और शेयर करने के लिए।',
+          'माइक्रोफोन: समर्थित ऑडियो या रिकॉर्डिंग फीचर्स के लिए।',
+          'नोटिफिकेशन: ऐप के अलर्ट प्राप्त करने के लिए।',
+          'परमिशन देने से मना करने पर संबंधित फीचर सही तरह काम नहीं कर सकता।'
+        ]
+      },
+      {
+        title: '13. अपने आप प्रोसेस होने वाली तकनीकी जानकारी',
+        icon: 'phone_android',
+        body: 'ऐप इस्तेमाल करते समय कुछ तकनीकी जानकारी VibeShot या उसके सेवा प्रदाताओं द्वारा प्रोसेस की जा सकती है, ताकि ऐप सही ढंग से चले और तकनीकी या सुरक्षा समस्याओं की जांच की जा सके।',
+        points: [
+          'डिवाइस और ऐप की बुनियादी जानकारी, जैसे ऑपरेटिंग सिस्टम और ऐप वर्जन।',
+          'ऐप या सेवा प्रदाता द्वारा तैयार की गई तकनीकी और त्रुटि संबंधी जानकारी।',
+          'ऐप सेवाओं से जुड़ने के लिए जरूरी नेटवर्क जानकारी।',
+          'दुरुपयोग, स्पैम और अनधिकृत गतिविधियों से सुरक्षा के लिए जरूरी जानकारी।'
+        ]
+      },
+      {
+        title: '14. जानकारी का उपयोग',
+        icon: 'settings',
+        body: 'आपकी जानकारी का उपयोग ऐप को चलाने, आपके अकाउंट को संभालने और आपके द्वारा इस्तेमाल की जाने वाली सुविधाएं देने के लिए किया जा सकता है।',
+        points: [
+          'यूज़र अकाउंट बनाना और बनाए रखना।',
+          'मैसेज और मीडिया पहुंचाना।',
+          'प्रोफाइल, पोस्ट, स्टोरी और इंटरैक्शन दिखाना।',
+          'प्राइवेसी, ब्लॉकिंग और अकाउंट सुरक्षा फीचर चलाना।',
+          'नोटिफिकेशन और अकाउंट रिकवरी उपलब्ध कराना।',
+          'तकनीकी समस्याओं को ठीक करना और ऐप की विश्वसनीयता बेहतर बनाना।',
+          'स्पैम, धोखाधड़ी और नियमों के उल्लंघन का पता लगाना।',
+          'सपोर्ट अनुरोधों का जवाब देना और यूज़र्स की सुरक्षा करना।'
+        ]
+      },
+      {
+        title: '15. थर्ड-पार्टी सेवा प्रदाता',
+        icon: 'cloud',
+        body: 'VibeShot कुछ बाहरी टेक्नोलॉजी प्रदाताओं की सेवाओं पर निर्भर करता है। ये प्रदाता ऐप की सेवाएं चलाने के लिए जरूरी जानकारी प्रोसेस कर सकते हैं। उनकी अपनी प्राइवेसी नीतियां और शर्तें भी लागू होती हैं।',
+        points: [
+          'Supabase का उपयोग बैकएंड, ऑथेंटिकेशन, डेटाबेस और फाइल स्टोरेज जैसी सेवाओं के लिए किया जा सकता है।',
+          'Google Firebase का उपयोग ऐप की कुछ इंफ्रास्ट्रक्चर और नोटिफिकेशन सेवाओं के लिए किया जा सकता है।',
+          'ये प्रदाता अपनी सेवाएं देने के लिए तकनीकी या अकाउंट संबंधी जानकारी प्रोसेस कर सकते हैं।',
+          'इन प्रदाताओं की जानकारी संभालने की प्रक्रिया उनकी अपनी नीतियों के अधीन भी होती है।',
+          'थर्ड-पार्टी इंफ्रास्ट्रक्चर के हर पहलू पर हमारा सीधा नियंत्रण नहीं होता।'
+        ]
+      },
+      {
+        title: '16. जानकारी कब साझा की जा सकती है',
+        icon: 'share',
+        body: 'हम आपकी निजी जानकारी को बेचते नहीं हैं। जानकारी केवल ऐप चलाने, कानून का पालन करने या यूज़र्स और सेवा की सुरक्षा के लिए आवश्यक परिस्थितियों में साझा की जा सकती है।',
+        points: [
+          'उन यूज़र्स के साथ जिनसे आप बातचीत या कंटेंट शेयर करते हैं।',
+          'VibeShot चलाने में मदद करने वाले इंफ्रास्ट्रक्चर प्रदाताओं के साथ।',
+          'कानून या वैध सरकारी अनुरोध के तहत आवश्यक होने पर।',
+          'धोखाधड़ी, दुरुपयोग या सुरक्षा घटनाओं की जांच के लिए आवश्यक होने पर।',
+          'व्यवसाय के हस्तांतरण या पुनर्गठन की स्थिति में, लागू सुरक्षा उपायों के अधीन।'
+        ]
+      },
+      {
+        title: '17. डेटा स्टोरेज और कितने समय तक रखा जाता है',
+        icon: 'storage',
+        body: 'जानकारी को उतने समय तक रखा जा सकता है जितना ऐप की सेवाएं देने, अकाउंट चलाने, कानूनी जिम्मेदारियां पूरी करने और विवादों को हल करने के लिए जरूरी हो। अलग-अलग जानकारी के लिए अवधि अलग हो सकती है।',
+        points: [
+          'मैसेज और मीडिया मैसेजिंग सुविधाएं देने के लिए स्टोर रह सकते हैं।',
+          'कुछ तकनीकी रिकॉर्ड सुरक्षा और समस्या की जांच के लिए रखे जा सकते हैं।',
+          'दूसरे यूज़र्स के पास मौजूद कॉपी आपके डिवाइस से कंटेंट हटाने पर भी रह सकती है।',
+          'बैकअप और थर्ड-पार्टी सिस्टम से जानकारी हटने में अतिरिक्त समय लग सकता है।'
+        ]
+      },
+      {
+        title: '18. आपके विकल्प और अधिकार',
+        icon: 'tune',
+        body: 'आपके पास अपनी जानकारी और VibeShot इस्तेमाल करने के तरीके से जुड़े विकल्प हैं। लागू कानून और तकनीकी सुविधा के अनुसार आप अपनी जानकारी देखने, सुधारने या हटाने का अनुरोध कर सकते हैं।',
+        points: [
+          'समर्थित अकाउंट सेटिंग्स से अपनी प्रोफाइल जानकारी बदलें।',
+          'ऑनलाइन स्टेटस और चैट प्राइवेसी विकल्प नियंत्रित करें।',
+          'यूज़र्स को ब्लॉक करें और बातचीत को मैनेज करें।',
+          'फोन की सेटिंग्स से परमिशन और नोटिफिकेशन नियंत्रित करें।',
+          'अपनी जानकारी या अकाउंट से जुड़ी सहायता के लिए सपोर्ट से संपर्क करें।',
+          'अकाउंट या डेटा हटाने के अनुरोध के लिए सपोर्ट ईमेल पर संपर्क करें। पहचान की पुष्टि मांगी जा सकती है।'
+        ]
+      },
+      {
+        title: '19. अकाउंट और कंटेंट हटाना',
+        icon: 'delete_outline',
+        body: 'यदि आप अपना अकाउंट बंद करना चाहते हैं या अपनी निजी जानकारी हटाने का अनुरोध करना चाहते हैं, तो नीचे दिए गए सपोर्ट ईमेल पर संपर्क करें। अकाउंट की पहचान के लिए जरूरी जानकारी दें, लेकिन अपना पासवर्ड कभी न भेजें।',
+        points: [
+          'अनुरोध पर कार्रवाई से पहले उचित पहचान सत्यापन मांगा जा सकता है।',
+          'कानूनी, सुरक्षा या जरूरी संचालन कारणों से कुछ जानकारी तुरंत नहीं हटाई जा सकती।',
+          'दूसरे यूज़र्स द्वारा पहले से प्राप्त या कॉपी की गई सामग्री हमारे नियंत्रण से बाहर हो सकती है।',
+          'बैकअप और थर्ड-पार्टी सिस्टम में हटाने की प्रक्रिया उनकी अपनी अवधि के अनुसार हो सकती है।'
+        ]
+      },
+      {
+        title: '20. बच्चों की गोपनीयता',
+        icon: 'family_restroom',
+        body: 'VibeShot उन बच्चों के उपयोग के लिए नहीं है जो लागू कानून के अनुसार निर्धारित न्यूनतम आयु से कम हैं। हम जानबूझकर ऐसे बच्चों की निजी जानकारी एकत्र करने का प्रयास नहीं करते जिन्हें सेवा इस्तेमाल करने की अनुमति नहीं है। यदि आपको लगे कि किसी बच्चे ने नियमों के विरुद्ध जानकारी दी है, तो हमसे संपर्क करें।',
+        points: []
+      },
+      {
+        title: '21. सुरक्षा और यूज़र की जिम्मेदारी',
+        icon: 'health_and_safety',
+        body: 'हम चाहते हैं कि VibeShot पर सभी यूज़र्स को सम्मानजनक और सुरक्षित अनुभव मिले। हालांकि कोई भी ऑनलाइन सेवा पूर्ण सुरक्षा या हर प्रकार के दुरुपयोग को रोकने की गारंटी नहीं दे सकती।',
+        points: [
+          'अपना पासवर्ड, OTP या बैंक जानकारी किसी को न बताएं।',
+          'अनजान लोगों से बातचीत करते समय सावधानी रखें।',
+          'निजी फोटो या संवेदनशील जानकारी केवल भरोसेमंद लोगों को भेजें।',
+          'संदिग्ध गतिविधि या सुरक्षा समस्या की जानकारी सपोर्ट टीम को दें।',
+          'किसी यूज़र से असहज महसूस होने पर ब्लॉक और प्राइवेसी विकल्प इस्तेमाल करें।'
+        ]
+      },
+      {
+        title: '22. दूसरे देशों में डेटा प्रोसेसिंग',
+        icon: 'public',
+        body: 'VibeShot चलाने के लिए इस्तेमाल होने वाले इंफ्रास्ट्रक्चर के अनुसार आपकी जानकारी आपके देश के अलावा अन्य देशों के डेटा सेंटर में प्रोसेस या स्टोर हो सकती है। जहां लागू हो, वहां संबंधित कानूनी आवश्यकताओं के अनुसार जानकारी की सुरक्षा के लिए उचित कदम उठाए जाते हैं।',
+        points: []
+      },
+      {
+        title: '23. इस नीति में बदलाव',
+        icon: 'update',
+        body: 'VibeShot के फीचर्स, तकनीक, कानूनी जरूरतों या डेटा संभालने के तरीकों में बदलाव होने पर यह नीति अपडेट की जा सकती है। अपडेटेड नीति ऐप या आधिकारिक पॉलिसी पेज पर प्रकाशित की जाएगी। जरूरत के अनुसार इसकी प्रभावी तारीख भी बदली जाएगी। कृपया समय-समय पर इस पेज को देखें।',
+        points: []
+      },
+      {
+        title: '24. मालिक और सपोर्ट से संपर्क',
+        icon: 'support_agent',
+        body: 'VibeShot से जुड़ा कोई सवाल, शिकायत, प्राइवेसी अनुरोध या सुरक्षा समस्या हो तो नीचे दिए गए ईमेल पर मालिक और सपोर्ट टीम से संपर्क करें। हम आपकी वास्तविक समस्याओं और सुझावों की समीक्षा करेंगे।',
+        points: [
+          'मालिक: Satyam',
+          'ऐप: VibeShot',
+          'सपोर्ट ईमेल: satyamdevl694@gmail.com'
+        ]
+      }
+    ];
+
+    function renderPage() {
+      document.documentElement.lang = isHindi ? 'hi' : 'en';
+      document.getElementById('appBarTitle').textContent = isHindi ? 'गोपनीयता नीति' : 'Privacy Policy';
+      document.getElementById('langToggleLabel').textContent = isHindi ? 'English' : 'हिन्दी';
+      document.getElementById('headerSubtitle').textContent = isHindi
+        ? 'आपकी गोपनीयता और सुरक्षा हमारे लिए महत्वपूर्ण है।'
+        : 'Your privacy, your choices, your control.';
+      document.getElementById('effectiveDate').textContent = isHindi
+        ? 'प्रभावी तिथि: 6 दिसंबर 2026'
+        : 'Effective date: December 6, 2026';
+      document.getElementById('noticeText').textContent = isHindi
+        ? 'VibeShot समर्थित निजी चैट में End-to-End Encryption (E2EE) का उपयोग करता है। जब यह सुरक्षा सक्रिय होती है, तो मैसेज भेजने वाले के डिवाइस पर एन्क्रिप्ट होते हैं और केवल इच्छित प्राप्तकर्ता के डिवाइस पर पढ़े जा सकते हैं। कुछ तकनीकी जानकारी, जैसे अकाउंट विवरण और डिलीवरी समय, फिर भी सेवा चलाने के लिए प्रोसेस हो सकती है।'
+        : 'VibeShot uses End-to-End Encryption (E2EE) for supported private chats. When encryption is active, messages are encrypted on the sender’s device and are designed to be readable only by the intended recipient on their device. Some technical information, such as account details and delivery timestamps, may still be processed to operate the service.';
+
+      document.getElementById('contactTitle').textContent = isHindi ? 'हमसे संपर्क करें' : 'Contact & Support';
+      document.getElementById('contactDesc').textContent = isHindi
+        ? 'गोपनीयता, सुरक्षा, अकाउंट या किसी अन्य सहायता के लिए VibeShot के मालिक और सपोर्ट टीम से संपर्क करें।'
+        : 'For privacy questions, security concerns, account assistance or any other support, contact the owner and support team.';
+      document.getElementById('ownerText').textContent = isHindi ? 'मालिक: Satyam' : 'Owner: Satyam';
+      document.getElementById('copyBtn').title = isHindi ? 'ईमेल कॉपी करें' : 'Copy email';
+      document.getElementById('footerNote').textContent = isHindi
+        ? 'VibeShot का उपयोग करके आप इस गोपनीयता नीति को पढ़ने और समझने की पुष्टि करते हैं।'
+        : 'By using VibeShot, you acknowledge that you have read and understood this Privacy Policy.';
+
+      const container = document.getElementById('sectionsContainer');
+      const activeSections = isHindi ? hindiSections : englishSections;
+
+      container.innerHTML = activeSections.map(sec => {
+        const pointsHtml = sec.points && sec.points.length > 0
+          ? `<ul class="points-list">
+              ${sec.points.map(pt => `
+                <li class="point-item">
+                  <span class="point-dot"></span>
+                  <span class="point-text">${pt}</span>
+                </li>
+              `).join('')}
+            </ul>`
+          : '';
+
+        return `
+          <article class="policy-section">
+            <div class="section-header">
+              <div class="section-icon-box">
+                <span class="material-symbols-outlined">${sec.icon}</span>
+              </div>
+              <h2 class="section-title">${sec.title}</h2>
+            </div>
+            <p class="section-body">${sec.body}</p>
+            ${pointsHtml}
+          </article>
+        `;
+      }).join('');
+    }
+
+    function toggleLanguage() {
+      isHindi = !isHindi;
+      renderPage();
+    }
+
+    let snackbarTimeout;
+    function copyEmail() {
+      const email = 'satyamdevl694@gmail.com';
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(email).then(showSnackbar);
+      } else {
+        const textArea = document.createElement('textarea');
+        textArea.value = email;
+        textArea.style.position = 'fixed';
+        textArea.style.left = '-9999px';
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        document.execCommand('copy');
+        textArea.remove();
+        showSnackbar();
+      }
+    }
+
+    function showSnackbar() {
+      const sb = document.getElementById('snackbar');
+      sb.textContent = isHindi ? 'ईमेल कॉपी हो गया' : 'Email copied';
+      sb.classList.add('show');
+      clearTimeout(snackbarTimeout);
+      snackbarTimeout = setTimeout(() => {
+        sb.classList.remove('show');
+      }, 2500);
+    }
+
+    // Initial render
+    renderPage();
+  </script>
+</body>
+</html>
